@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function CollectionsAdminPage(){return <section className="section"><p className="hero-kicker">Admin</p><h1 style={{fontFamily:"var(--font-space)",fontSize:48}}>Collections</h1><p>Collections are derived from product categories until a dedicated collection editor is configured. Existing product categories remain unchanged.</p><Link href="/admin" className="button-secondary">Manage products</Link></section>}
